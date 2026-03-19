@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Compra Recycle View</string>
+    <string name="total_price_format">Preu Total: %.2f €</string>
+    <string name="summary_button">Veure Resum</string>
+    <string name="confirm_button">Confirmar Compra</string>
+    <string name="back_button">Tornar</string>
+    <string name="units_format">%d unitats</string>
+    <string name="confirm_log_msg">S’ha confirmat la compra dels següents productes:</string>
+</resources>
